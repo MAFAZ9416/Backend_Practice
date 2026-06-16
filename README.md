@@ -1,3 +1,10 @@
+## Project Reference
+
+This project was completed as part of the Roadmap.sh Backend Developer roadmap.
+
+Project URL:
+https://roadmap.sh/projects/blogging-platform-api
+
 # Personal Blog API
 
 A RESTful Blog API built using **Python**, **Django**, and **Django REST Framework (DRF)**. This project allows users to perform complete CRUD (Create, Read, Update, Delete) operations on blog posts and search posts using query parameters.
